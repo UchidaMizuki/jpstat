@@ -10,7 +10,7 @@ url <- "https://opendata.resas-portal.go.jp"
 
 session <- bow(
   str_glue("{url}/docs/api/v1/index.html"),
-  user_agent = "jpstat (uchidamizuki@vivaldi.net)",
+  user_agent = "jpstat (dev@uchidamizuki.com)",
   delay = 1
 )
 
