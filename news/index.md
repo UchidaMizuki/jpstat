@@ -2,7 +2,11 @@
 
 ## jpstat (development version)
 
+- Updated the maintainer email address to <dev@uchidamizuki.com>.
+
 ## jpstat 0.5.0
+
+CRAN release: 2026-07-20
 
 - [`collect()`](https://dplyr.tidyverse.org/reference/compute.html)
   methods for `estat` objects are now documented, including the
